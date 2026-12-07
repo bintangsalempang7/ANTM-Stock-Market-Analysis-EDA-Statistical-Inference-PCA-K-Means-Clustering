@@ -1,0 +1,2 @@
+# ANTM-Stock-Market-Analysis-EDA-Statistical-Inference-PCA-K-Means-Clustering
+An analysis of historical stock market data of PT Aneka Tambang Tbk (ANTM) using Python, covering Exploratory Data Analysis (EDA), Statistical Inference, Principal Component Analysis (PCA), and K-Means Clustering to identify stock price patterns, market volatility, trading volume relationships, and market behavior segments.
